@@ -16,6 +16,13 @@ A personal collection of interior design inspiration, ideas, and resources.
 - [ ] Kitchen layout options
 - [ ] Lighting plan
 
+## Tips
+
+- Start with a focal point in each room (fireplace, large window, statement piece)
+- Use the 60-30-10 color rule: 60% dominant, 30% secondary, 10% accent
+- Mix textures to add depth — wood, linen, metal, glass
+- Good lighting transforms a space more than any furniture change
+
 ## Resources
 
 - Collect swatches and fabric samples
